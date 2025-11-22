@@ -1,0 +1,32 @@
+.container{
+    height: 500px;
+    border: 2px solid black ;
+    display: flex;
+    /* flex-wrap: wrap   ; */
+    justify-content:center ;
+    align-items: flex-start;
+    align-content:flex-start;
+    /* gap: 10px; */
+}
+
+.box{
+    border: 1px solid red;
+    background-color: aquamarine;
+    width: 70px;
+}
+
+#box1{
+    width: 100px;
+    order: 1;
+    flex-shrink: 4;
+    /* flex-grow: 1; */
+
+}
+#box3{
+    order: 6;
+    flex-shrink: 2;
+    /* flex-grow: 1 ; */
+}
+#box2{
+    order: 4;
+}

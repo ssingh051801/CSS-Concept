@@ -1,0 +1,18 @@
+.container{
+    height: 500px;
+    border: 2px solid black ;
+    display: flex;  
+    /* flex-direction: column;   property de sakte hai = row , column , row-reverse , colomn-reverse */
+     flex-wrap: wrap   ;   /* property = wrap , nowrap , wrap-reverse  */
+    justify-content:center ; /* we can give these property flex-start , flex-end , centre, space-between , space-between, space-evenly*/
+    align-items: center; /* flex-stast, flex-end , centre , baseline , skretch */
+    /* gap: 10px; */
+    align-content:space-around; /* we can give these property flex-start , flex-end , centre, space-between , space-between, space-evenly*/
+
+}
+
+.box{
+    border: 1px solid red;
+    background-color: aquamarine;
+    width: 70px;
+}

@@ -1,0 +1,26 @@
+.container{
+    display: flex;
+    /* margin-top: 100px; */
+    justify-content: center;
+    align-items: center;
+}
+.box{
+    border: 2px solid black;
+    height: 300px;
+    width: 400px;  
+    background-color: antiquewhite;
+}
+
+.box3{
+    transform: translate(330px , -15px);
+}
+.box5{
+  transform: translate(0px ,220px);
+}
+.box6{
+    transform: translate(330px ,201px);
+  }
+
+  .box4{
+    transform: translate(160px ,110px);
+  }
